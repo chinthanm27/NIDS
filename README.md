@@ -1,5 +1,7 @@
 # NIDS (Network Intrusion Detection System)
 
+**[Download for Windows](https://chinthanm27.github.io/NIDS/)** (Windows 10 or 11, 64-bit)
+
 A real-time network intrusion detection console: a cinematic 3D landing page, a SOC dashboard, an interactive
 3D network digital twin, a threat globe, explainable anomaly investigation, a grounded security assistant,
 model analytics, historical replay and reporting.
